@@ -43,7 +43,6 @@
     "sable_render.PlacementClientMixin",
     "sable_render.VisualizationManagerImplMixin",
     "search_alias.SessionSearchTreesMixin",
-    "silence_jei.ItemStackListFactoryMixin",
     "sounds.SoundEngineMixin",
     "sounds.SoundManagerMixin",
     "throttle_lever.GameRendererMixin",
