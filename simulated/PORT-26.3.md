@@ -29,6 +29,9 @@ Interactive checks: see below. Not yet run: the diagram screen.
    gone in Create Fly 26.3.
 8. **End Sea level hook** (`mixin/end_sea/LevelRendererMixin`) removed: it called `EndSeaRenderer.render`, which
    was already a no-op on Fabric.
+9. **JEI log filter** (`mixin/silence_jei`) removed: JEI 30.30 stopped logging empty creative-tab stacks, and its
+   31.x `create()` moved the tab loop into a lambda, so there was nothing left to silence — while the required
+   injection made every world join fail with JEI installed.
 
 ## Fixed after the first load
 
